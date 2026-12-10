@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title" lang="bn" xml:lang="bn">
+<title id="title">বর্ণিল</title>
+<rect id="tile" width="1024" height="1024" fill="#2E46D1"/>
+<path id="mark" fill="#FFFFFF" d="M273.067 292.978L750.933 292.978L750.933 339.437L273.067 339.437ZM273.067 379.259L750.933 379.259L750.933 731.022L485.452 731.022L306.252 425.719L273.067 425.719ZM379.259 425.719L523.396 671.289L691.2 671.289L691.2 425.719Z"/>
+</svg>
