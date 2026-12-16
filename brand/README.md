@@ -33,6 +33,10 @@ the logo files and the brand identity book. everything here is drawn from the lo
   - logo, mark and wordmark in graphite, white and black, plus the app icon, square and rounded.
   - one artboard each, sized in points to the drawing.
 
+## victory day
+
+`victory-day/` holds the logo for 16 december, in the colours of the flag: bottle green, with one red disc across the mark and the name. the shapes are unchanged. its README lists the files.
+
 ## colour
 
 | | hex | rgb | cmyk, ISO Coated v2 | pantone, nearest |

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="66" viewBox="0 0 72 66" role="img" aria-labelledby="title" lang="bn" xml:lang="bn">
+<title id="title">বর্ণিল · বিজয় দিবস</title>
+<mask id="mark-shape" maskUnits="userSpaceOnUse" x="0" y="0" width="72" height="66"><path fill="#fff" d="M0 0L72 0L72 7L0 7ZM0 13L72 13L72 66L32 66L5 20L0 20ZM16 20L37.717 57L63 57L63 20Z"/></mask>
+<g id="mark" mask="url(#mark-shape)"><rect width="72" height="66" fill="#FFFFFF"/><circle id="mark-sun" cx="83" cy="26.072" r="40.013" fill="#DA291C"/></g>
+</svg>
