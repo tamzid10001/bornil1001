@@ -1,6 +1,8 @@
 # বর্ণিল brand kit
 
-the logo files and the brand identity book. everything here is drawn from the logo in `components/os/logo.tsx` and from the identity the website already uses (`public/index.html`, `public/manifesto.html`). nothing was redrawn.
+the logo files and the brand identity book. everything here is drawn from the logo in `components/os/logo.tsx` and from the identity the website already uses (`public/index.html`, `public/manifesto.html`).
+
+**version 1.1 (december 2026):** the mark's slanted line is now an upright stem. the stem stands at x 18.5–27.5 in the mark's 72 × 66 drawing, and the top bar and the matra keep their full width, so the matra reaches out to the left of the box. every file here, the favicon and the app icon were rebuilt from that drawing. the wordmark is unchanged.
 
 ## the book
 
@@ -37,13 +39,20 @@ the logo files and the brand identity book. everything here is drawn from the lo
 
 `victory-day/` holds the logo for 16 december, in the colours of the flag: bottle green, with one red disc across the mark and the name. the shapes are unchanged. its README lists the files.
 
-## facebook cover
+## facebook
 
-`social/bornil-facebook-cover-1640x924.png` is the Page cover. it's the kit's own pixel ব, from the favicon drawing and unaltered, scaled up and centred. it stands on the bangla alphabet: the 11 vowels and 39 consonants as taught in bangladesh, drawn as pixels in the rule colour along the bottom. it uses three colours (paper, graphite and the rule), and every pixel sits on one grid.
+`social/` holds the Page's profile picture and cover.
+
+- **profile picture:** `bornil-facebook-profile-2048.png` (or `-1024`, `.jpg`, `.svg`). the white mark on ink, #2E46D1, centred. facebook shows it as a circle, and the mark stays well inside it.
+- **cover:** `bornil-facebook-cover-1640x924.png`. the mark in graphite on paper, centred, standing on the bangla alphabet: the 11 vowels and 39 consonants as taught in bangladesh, drawn as pixels in the rule colour along the bottom. every edge of the mark is upright or level, so it lands exactly on the pixel grid.
+
+the website's link preview, `public/bornil-og.png` (1640 × 859), is the same cover reframed so link crops keep every letter.
+
+for the cover:
 
 - **upload the png as it is,** from a desktop browser. it's lossless and about 9 KB, and facebook re-encodes every cover once, so this gives it a perfect source. the jpg beside it (quality 95, no chroma subsampling) is only for tools that refuse png.
 - **position it.** if facebook's desktop editor shows a band rather than the whole image, drag the image down a little (5–13 px). the band then ends between the first and second rows of letters.
-- **check a phone.** after publishing, open the Page in the facebook app as a visitor. the profile picture sits at the lower left and comes close to the ব's foot on some phones.
+- **check a phone.** after publishing, open the Page in the facebook app as a visitor. the profile picture sits at the lower left. on most phones it stays well clear of the mark, but on phones that crop the cover more tightly it comes within a few pixels of the mark's lower-left corner.
 
 ## colour
 
@@ -63,7 +72,7 @@ the greys, the product's state colours and the dark theme are in the book, on pa
 
 ## how these were made
 
-- the svg paths are the logo's own, copied unchanged from `components/os/logo.tsx`. the favicon drawing is copied from `public/favicon.svg`.
+- the svg paths are the logo's own, from `components/os/logo.tsx` (with the straightened mark of version 1.1). the favicon drawing is the same mark on the 32-pixel grid, in `public/favicon.svg`.
 - png and jpg files were rendered from those svgs in chromium.
 - the ai files were written from the same paths.
 - cmyk values were converted through ISO Coated v2 (FOGRA39), relative colorimetric with black point compensation. the exception is ink, whose mix was chosen as the closest match measured through that profile.
