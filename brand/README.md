@@ -37,6 +37,14 @@ the logo files and the brand identity book. everything here is drawn from the lo
 
 `victory-day/` holds the logo for 16 december, in the colours of the flag: bottle green, with one red disc across the mark and the name. the shapes are unchanged. its README lists the files.
 
+## facebook cover
+
+`social/bornil-facebook-cover-1640x924.png` is the Page cover. it's the kit's own pixel ব, from the favicon drawing and unaltered, scaled up and centred. it stands on the bangla alphabet: the 11 vowels and 39 consonants as taught in bangladesh, drawn as pixels in the rule colour along the bottom. it uses three colours (paper, graphite and the rule), and every pixel sits on one grid.
+
+- **upload the png as it is,** from a desktop browser. it's lossless and about 9 KB, and facebook re-encodes every cover once, so this gives it a perfect source. the jpg beside it (quality 95, no chroma subsampling) is only for tools that refuse png.
+- **position it.** if facebook's desktop editor shows a band rather than the whole image, drag the image down a little (5–13 px). the band then ends between the first and second rows of letters.
+- **check a phone.** after publishing, open the Page in the facebook app as a visitor. the profile picture sits at the lower left and comes close to the ব's foot on some phones.
+
 ## colour
 
 | | hex | rgb | cmyk, ISO Coated v2 | pantone, nearest |
