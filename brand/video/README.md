@@ -30,7 +30,7 @@ the film has one idea: the word "home" under a roof. it opens as a promise, come
 | 1:08 | বর্ণিল is building models that **read, write, and reason** |  |
 | 1:12 | in Bangla **from the ground up.** | the pixel alphabet, stacking up row by row |
 | 1:15 | A first step **home.** | the roof, finished |
-| 1:18 | **বর্ণিল-Mini (Research Preview)**\* Launching 1 January 2027 · bornil.io/bornil-mini \* বর্ণিল-Mini (Research Preview) is fine-tuned from Google’s Gemma-4-E2B. | the logo |
+| 1:18 | **বর্ণিল-Mini (Research Preview)**\* Launching 21 February 2027 · bornil.io/bornil-mini \* বর্ণিল-Mini (Research Preview) is fine-tuned from Google’s Gemma-4-E2B. | the logo |
 
 ## rules it follows
 
