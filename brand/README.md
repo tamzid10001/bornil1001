@@ -54,6 +54,10 @@ for the cover:
 - **position it.** if facebook's desktop editor shows a band rather than the whole image, drag the image down a little (5–13 px). the band then ends between the first and second rows of letters.
 - **check a phone.** after publishing, open the Page in the facebook app as a visitor. the profile picture sits at the lower left. on most phones it stays well clear of the mark, but on phones that crop the cover more tightly it comes within a few pixels of the mark's lower-left corner.
 
+## launch film
+
+`video/` holds the বর্ণিল-Mini launch film: `bornil-mini-launch-film.mp4`, 84 seconds, 1080p, silent and cut to 120 beats a minute, with a poster for the thumbnail. its README has the script with times, and how to change the film and render it again.
+
 ## colour
 
 | | hex | rgb | cmyk, ISO Coated v2 | pantone, nearest |
